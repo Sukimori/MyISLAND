@@ -1,8 +1,6 @@
 # Dynamic Island Overlay
 
-[![Release](https://img.shields.io/badge/release-1.0--kiamboy-orange?style=for-the-badge)](https://github.com/Sukimori/MyISLAND/releases/tag/v1.0-kiamboy)
 ![Platform](https://img.shields.io/badge/platform-Android-3DDC84?style=for-the-badge)
-![Language](https://img.shields.io/badge/UI-EN%20%7C%20ID-blue?style=for-the-badge)
 
 ---
 
@@ -21,28 +19,10 @@ Instead of treating the camera cutout as dead space, the goal is to turn the top
 | **Media & Notifications** | Displays ongoing playback state and notification alerts in a compact island view |
 | **Active App Detection** | Optionally shows the currently active app via Android Accessibility Service |
 | **Cutout Calibration** | Lets you adjust **Offset X**, **Offset Y**, and **Size (dp)** to match your exact screen cutout |
-| **Language Support** | Defaults to **English**, and automatically adapts to **Indonesian** when set on the device |
 
 ## Download
 
-Get the `1.0-kiamboy` build on the [Releases](https://github.com/Sukimori/MyISLAND/releases/tag/v1.0-kiamboy) page.
-
-## Build on Arch Linux (CLI)
-
-```fish
-sudo pacman -S jdk-openjdk gradle
-yay -S android-sdk-cmdline-tools-latest
-
-set -gx ANDROID_HOME /opt/android-sdk
-sdkmanager "platforms;android-34" "build-tools;34.0.0" "platform-tools"
-yes | sdkmanager --licenses
-
-cd ~/Projects/MyISLAND
-echo "sdk.dir=$ANDROID_HOME" > local.properties
-gradle wrapper
-./gradlew assembleDebug
-adb install -r app/build/outputs/apk/debug/app-debug.apk
-```
+Get the build on the [Releases](https://github.com/Sukimori/MyISLAND/releases) page.
 
 ## Setup
 
