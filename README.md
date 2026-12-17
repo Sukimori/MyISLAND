@@ -1,18 +1,21 @@
-# Lumi
+# Pula (1.0 kiamboy)
 
-Overlay mirip Dynamic Island untuk punch hole di kiri (Realme 8 4G).
+Dynamic Island overlay for left punch-hole displays (`com.skmri.pula`, tested on Realme 8 4G).
+UI supports English by default and automatically switches to Indonesian when the device language is set to Indonesian.
 
-## Build di Arch Linux (tanpa Android Studio)
-```
+## Build on Arch Linux (without Android Studio)
+```fish
 sudo pacman -S jdk-openjdk gradle
-yay -S android-sdk-cmdline-tools-latest   # atau unduh cmdline-tools manual
-export ANDROID_HOME=/opt/android-sdk
+yay -S android-sdk-cmdline-tools-latest   # or download cmdline-tools manually
+set -gx ANDROID_HOME /opt/android-sdk
 sdkmanager "platforms;android-34" "build-tools;34.0.0" "platform-tools"
 yes | sdkmanager --licenses
 echo "sdk.dir=$ANDROID_HOME" > local.properties
-gradle wrapper              # pakai Gradle terbaru, cocok dengan AGP 9.5
-./gradlew assembleDebug
-adb install -r app/build/outputs/apk/debug/app-debug.apk
+gradle wrapper
+./gradlew assembleRelease
+adb install -r app/build/outputs/apk/release/app-release-unsigned.apk
 ```
-## Pemakaian
-Buka app -> beri 3 izin -> Mulai -> putar musik -> kalibrasi X/Y/Ukuran bila pill tidak pas di lubang.
+
+## Usage
+1. Open **Pula** and grant the required permissions (Overlay, Notification Access, Battery Optimization, and Accessibility).
+2. Tap **Start** (`Mulai`), play media/notifications, and calibrate **X / Y / Size** so the pill aligns with the camera cutout.
