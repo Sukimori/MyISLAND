@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Pula</string>
+    <string name="grant_perms">1) Beri izin dulu</string>
+    <string name="perm_overlay">Izin: Tampil di atas app lain</string>
+    <string name="perm_notif">Izin: Akses notifikasi (untuk musik)</string>
+    <string name="perm_battery">Izin: Abaikan optimasi baterai</string>
+    <string name="perm_accessibility">Izin: Aksesibilitas (deteksi app aktif)</string>
+    <string name="show_active_app">Tampilkan app yang sedang dibuka</string>
+    <string name="run_section">2) Jalankan</string>
+    <string name="btn_start">Mulai</string>
+    <string name="btn_stop">Berhenti</string>
+    <string name="calib_section">3) Kalibrasi posisi pill ke lubang kamera</string>
+    <string name="offset_x">Geser X: %1$d dp</string>
+    <string name="offset_y">Geser Y: %1$d dp</string>
+    <string name="size_dp">Ukuran: %1$d dp</string>
+    <string name="no_music">Tidak ada musik</string>
+    <string name="active_app_sub">Aplikasi aktif • Ketuk untuk buka</string>
+    <string name="new_notif">Notifikasi Baru</string>
+    <string name="tap_to_open">Ketuk untuk membuka</string>
+    <string name="notif_header">Notifikasi (%1$d)</string>
+    <string name="clear_all">Hapus semua</string>
+    <string name="pula_active">Pula aktif</string>
+</resources>
